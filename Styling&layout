@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    background-color: green;
+}
+
+h1 {
+    color: black;
+    text-align: center;
+}
+
+p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+    font-size: 20px;
+}
+</style>
+</head>
+<body>
+<h1>Ubuntu Mind </h1>
+<h2>Healing Together, Growing Stronger</h2>
+<p>Created by Zahara A and Shari Clarke</p>
+</body>
+</html>
